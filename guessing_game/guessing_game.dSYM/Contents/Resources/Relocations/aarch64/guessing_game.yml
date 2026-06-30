@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/stefanbayne/C_Projects/C-Programming/guessing_game/guessing_game'
+relocations:     []
+...
